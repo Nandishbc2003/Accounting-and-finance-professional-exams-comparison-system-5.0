@@ -1,0 +1,77 @@
+table,field,meaning,editable,example
+courses,id,Id,"Yes, edit CSV or Excel then re-upload or replace file",ca-india
+courses,name,Name,"Yes, edit CSV or Excel then re-upload or replace file",Chartered Accountant India
+courses,short_name,Short name,"Yes, edit CSV or Excel then re-upload or replace file",CA India
+courses,category,Category,"Yes, edit CSV or Excel then re-upload or replace file",Accounting & Reporting
+courses,awarding_body,Awarding body,"Yes, edit CSV or Excel then re-upload or replace file",ICAI
+courses,jurisdiction,Jurisdiction,"Yes, edit CSV or Excel then re-upload or replace file",India
+courses,level,Level,"Yes, edit CSV or Excel then re-upload or replace file",Professional
+courses,min_education,Min education,"Yes, edit CSV or Excel then re-upload or replace file",School or Graduate routes
+courses,official_url,Official url,"Yes, edit CSV or Excel then re-upload or replace file",https://www.icai.org
+courses,structure,Structure,"Yes, edit CSV or Excel then re-upload or replace file","Foundation, Intermediate, Final and practical training"
+courses,description,Description,"Yes, edit CSV or Excel then re-upload or replace file","Chartered Accountant India (CA India) is a professional route in accounting & reporting, awarded or recognised by ICAI f"
+courses,subjects,Subjects,"Yes, edit CSV or Excel then re-upload or replace file",Financial Accounting;Financial Reporting;Management Accounting;Auditing and Assurance;Taxation;Corporate Law;Business Ec
+courses,target_roles,Target roles,"Yes, edit CSV or Excel then re-upload or replace file",Accountant;Audit Associate;Financial Reporting Analyst;Finance Manager;Controller;Chief Financial Officer
+courses,key_skills,Key skills,"Yes, edit CSV or Excel then re-upload or replace file",Accounting;Reporting;Excel;Reconciliation;Audit evidence;Tax basics;Communication
+courses,duration_estimate,Duration estimate,"Yes, edit CSV or Excel then re-upload or replace file","About 2 to 5 years, depending on exemptions, attempts and training"
+courses,study_hours_estimate,Study hours estimate,"Yes, edit CSV or Excel then re-upload or replace file",1200 to 3500 hours indicative
+courses,cost_band,Cost band,"Yes, edit CSV or Excel then re-upload or replace file",Medium
+courses,cost_note,Cost note,"Yes, edit CSV or Excel then re-upload or replace file","Relative band only, not a fee quote. Add registration, exam, membership, tuition, material, travel and retake costs in F"
+courses,exam_frequency,Exam frequency,"Yes, edit CSV or Excel then re-upload or replace file",Multiple windows or annual cycles depending on body. Verify current calendar.
+courses,exam_format,Exam format,"Yes, edit CSV or Excel then re-upload or replace file","Computer based, written, coursework or mixed depending on body and paper. Verify current format."
+courses,work_experience,Work experience,"Yes, edit CSV or Excel then re-upload or replace file",Required or commonly required. Verify exact months and role rules.
+courses,practical_training,Practical training,"Yes, edit CSV or Excel then re-upload or replace file",May be required for membership or licence. Verify with body.
+courses,exemptions,Exemptions,"Yes, edit CSV or Excel then re-upload or replace file",Possible for prior qualifications or subjects in some routes. Verify exemption policy and fees.
+courses,recognition,Recognition,"Yes, edit CSV or Excel then re-upload or replace file",Recognised by employers in its home market and related finance roles. Recognition outside home jurisdiction varies.
+courses,india_relevance_1_5,India relevance 1 5,"Yes, edit CSV or Excel then re-upload or replace file",5
+courses,global_mobility_1_5,Global mobility 1 5,"Yes, edit CSV or Excel then re-upload or replace file",2
+courses,difficulty_1_5,Difficulty 1 5,"Yes, edit CSV or Excel then re-upload or replace file",5
+courses,demand_note,Demand note,"Yes, edit CSV or Excel then re-upload or replace file","Demand varies by city, employer type and experience. Use Jobs and Salary search links for current evidence."
+courses,salary_note,Salary note,"Yes, edit CSV or Excel then re-upload or replace file","No salary figure is bundled. Use Salary search links and enter verified figures in Exams, Pass Rates and Jobs page."
+courses,pass_rate_note,Pass rate note,"Yes, edit CSV or Excel then re-upload or replace file",No pass rate is bundled. Use Pass rate search link and official result notices.
+courses,exam_date_note,Exam date note,"Yes, edit CSV or Excel then re-upload or replace file",No exam date is bundled. Use Exam dates search link and official calendar.
+courses,study_mode,Study mode,"Yes, edit CSV or Excel then re-upload or replace file","Self study, online, classroom or employer supported depending on provider"
+courses,language,Language,"Yes, edit CSV or Excel then re-upload or replace file",Mainly English for most routes. Verify paper language and centre rules.
+courses,maths_requirement,Maths requirement,"Yes, edit CSV or Excel then re-upload or replace file",Medium
+courses,best_for,Best for,"Yes, edit CSV or Excel then re-upload or replace file","Students and professionals targeting accountant, audit associate"
+courses,not_ideal_if,Not ideal if,"Yes, edit CSV or Excel then re-upload or replace file","You need a guaranteed job, exact fee or exact date without checking the official body, or you dislike regular study and "
+courses,next_step,Next step,"Yes, edit CSV or Excel then re-upload or replace file","Open official site, confirm eligibility and exemptions, then compare cost, duration and subjects with 2 to 3 alternative"
+courses,data_status,Data status,"Yes, edit CSV or Excel then re-upload or replace file",Bundled descriptive data. Verify official facts before admission or payment.
+courses,last_reviewed,Last reviewed,"Yes, edit CSV or Excel then re-upload or replace file",2026-12-26
+courses,accounting_intensity_1_5,Accounting intensity 1 5,"Yes, edit CSV or Excel then re-upload or replace file",5
+courses,finance_intensity_1_5,Finance intensity 1 5,"Yes, edit CSV or Excel then re-upload or replace file",3
+courses,audit_intensity_1_5,Audit intensity 1 5,"Yes, edit CSV or Excel then re-upload or replace file",4
+courses,tax_intensity_1_5,Tax intensity 1 5,"Yes, edit CSV or Excel then re-upload or replace file",3
+courses,law_intensity_1_5,Law intensity 1 5,"Yes, edit CSV or Excel then re-upload or replace file",3
+courses,maths_intensity_1_5,Maths intensity 1 5,"Yes, edit CSV or Excel then re-upload or replace file",3
+courses,data_intensity_1_5,Data intensity 1 5,"Yes, edit CSV or Excel then re-upload or replace file",3
+courses,communication_intensity_1_5,Communication intensity 1 5,"Yes, edit CSV or Excel then re-upload or replace file",4
+subjects,course_id,Course id,"Yes, edit CSV or Excel then re-upload or replace file",ca-india
+subjects,course,Course,"Yes, edit CSV or Excel then re-upload or replace file",CA India
+subjects,category,Category,"Yes, edit CSV or Excel then re-upload or replace file",Accounting & Reporting
+subjects,subject_order,Subject order,"Yes, edit CSV or Excel then re-upload or replace file",1
+subjects,subject,Subject,"Yes, edit CSV or Excel then re-upload or replace file",Financial Accounting
+subjects,indicative_weight,Indicative weight,"Yes, edit CSV or Excel then re-upload or replace file",Core
+subjects,search_url,Search url,"Yes, edit CSV or Excel then re-upload or replace file",https://www.google.com/search?q=CA+India+Financial+Accounting+syllabus+topics
+topics,topic_id,Topic id,"Yes, edit CSV or Excel then re-upload or replace file",accounting-equation
+topics,topic,Topic,"Yes, edit CSV or Excel then re-upload or replace file",Accounting equation
+topics,subject,Subject,"Yes, edit CSV or Excel then re-upload or replace file",Financial Accounting
+topics,difficulty,Difficulty,"Yes, edit CSV or Excel then re-upload or replace file",Foundation
+topics,learn_search_url,Learn search url,"Yes, edit CSV or Excel then re-upload or replace file",https://www.google.com/search?q=Accounting+equation+explained+accounting+finance
+topics,video_search_url,Video search url,"Yes, edit CSV or Excel then re-upload or replace file",https://www.youtube.com/results?search_query=Accounting+equation+lecture
+topics,practice_search_url,Practice search url,"Yes, edit CSV or Excel then re-upload or replace file",https://www.google.com/search?q=Accounting+equation+practice+questions+pdf
+articles_search,course_id,Course id,"Yes, edit CSV or Excel then re-upload or replace file",ca-india
+articles_search,course,Course,"Yes, edit CSV or Excel then re-upload or replace file",CA India
+articles_search,category,Category,"Yes, edit CSV or Excel then re-upload or replace file",Accounting & Reporting
+articles_search,link_type,Link type,"Yes, edit CSV or Excel then re-upload or replace file",Official website
+articles_search,url,Url,"Yes, edit CSV or Excel then re-upload or replace file",https://www.icai.org
+articles_search,note,Note,"Yes, edit CSV or Excel then re-upload or replace file",Opens external search or official site. Verify facts on official body page.
+roles,role,Role,"Yes, edit CSV or Excel then re-upload or replace file",Accountant
+roles,key_skills,Key skills,"Yes, edit CSV or Excel then re-upload or replace file",Accounting;Excel;GST;TDS;Reconciliation
+roles,related_category,Related category,"Yes, edit CSV or Excel then re-upload or replace file",Accounting & Reporting
+roles,jobs_search_url,Jobs search url,"Yes, edit CSV or Excel then re-upload or replace file",https://www.google.com/search?q=Accountant+jobs+India
+roles,salary_search_url,Salary search url,"Yes, edit CSV or Excel then re-upload or replace file",https://www.google.com/search?q=Accountant+salary+India
+roles,skills_search_url,Skills search url,"Yes, edit CSV or Excel then re-upload or replace file",https://www.google.com/search?q=Accountant+skills+required
+feature_audit,feature,Feature,"Yes, edit CSV or Excel then re-upload or replace file",Overview dashboard with counts and charts
+feature_audit,status,Status,"Yes, edit CSV or Excel then re-upload or replace file",In revised zip
+feature_audit,note,Note,"Yes, edit CSV or Excel then re-upload or replace file",Overview screen

@@ -1,0 +1,77 @@
+feature_no,group,feature,status,note
+1,Overview,Dashboard counters for courses categories topics links,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+2,Overview,Chart by category,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+3,Overview,Chart by jurisdiction,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+4,Overview,Chart by level and cost band,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+5,Overview,Featured courses,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+6,Overview,Recently viewed courses,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+7,Course Finder,Guided step by step course finder,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+8,Explore,100 course catalogue,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+9,Explore,Short name search CA CPA ACCA CFA,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+10,Explore,Full text search in description subjects roles skills,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+11,Explore,Category filter,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+12,Explore,Jurisdiction filter,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+13,Explore,Awarding body filter,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+14,Explore,Level filter,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+15,Explore,Education level filter,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+16,Explore,Cost band filter,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+17,Explore,Target role filter,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+18,Explore,Maths requirement filter,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+19,Explore,Grid card view,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+20,Explore,List table view,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+21,Explore,Course profile tabs overview subjects careers links,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+22,Explore,Add to compare from catalogue and profile,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+23,Explore,Add to shortlist from catalogue and profile,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+24,Compare,Compare 2 to 6 courses,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+25,Compare,40 plus comparison factors table,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+26,Compare,Radar chart for accounting finance audit tax law maths data communication,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+27,Compare,Bar chart difficulty India relevance global mobility,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+28,Compare,Comparison CSV download,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+29,Compare,Comparison Excel download,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+30,Eligibility,Eligibility checker by education and experience,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+31,Eligibility,Exemptions guidance with official search links,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+32,Eligibility,Registration checklist generator,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+33,Eligibility,Checklist download,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+34,Recommendation,Recommendation presets,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+35,Recommendation,Adjustable weights,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+36,Recommendation,Ranked recommendations with reasons,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+37,Recommendation,Budget sensitivity check,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+38,Careers,24 career roles table,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+39,Careers,Role jobs and salary search links,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+40,Careers,Skills gap selector,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+41,Careers,Skills gap table and radar chart,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+42,Fees,Fee component calculator with user entered fees,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+43,Fees,Retake and extra year scenario,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+44,Fees,Monthly saving planner,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+45,Fees,Currency conversion at user rate,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+46,Fees,Fee plan CSV download,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+47,Syllabus,Subject map for 100 courses,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+48,Syllabus,Topic search,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+49,Syllabus,Topic subject and difficulty filters,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+50,Syllabus,Topic learn video and practice links,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+51,Syllabus,Subject coverage comparison for selected courses,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+52,Study Planner,Study hours allocation by subject,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+53,Study Planner,Study plan CSV download,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+54,Study Planner,Calendar ICS download,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+55,Study Planner,Saved plan in workspace export,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+56,Exams and Jobs,Exam dates search links per course,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+57,Exams and Jobs,Pass rate search links per course,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+58,Exams and Jobs,Salary and jobs search links per course,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+59,Exams and Jobs,User verified exam pass rate salary entry,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+60,Exams and Jobs,Own exam calendar entries with ICS download,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+61,Articles and Search,Articles and guides links per course,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+62,Articles and Search,Google News YouTube official syllabus fees eligibility search hub,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+63,Workspace,Saved shortlist add and remove,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+64,Workspace,Saved comparisons,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+65,Workspace,Workspace export JSON,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+66,Workspace,Workspace import JSON,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+67,Data,Data editor for courses table,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+68,Data,Upload CSV to replace catalogue in session,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+69,Data,Download editable Excel CSV and JSON data,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+70,Data,Feature audit data dictionary and validation report,In revised zip,Implemented in app screen or bundled data file. Verify official fees dates and pass rates before deciding.
+71,Honest limits,6000 unique topics,Not padded,Bundled topic bank has 1135 unique curated topics plus 1000 course subject rows and 1200 article search links. Add topics in Excel instead of dummy repeats.
+72,Honest limits,Bundled exact fees exam dates pass rates salaries,Not fabricated,Search links and user verified entry are provided. Exact values change by body country attempt and employer.
+73,Honest limits,User login and permanent public workspace,Not included,Needs authentication and managed database. Workspace export import JSON is provided.
+74,Honest limits,Live scraping and browser automation,Not included,Clickable official Google News and YouTube search links are provided instead.
+75,Deployment,Light dark theme animated CSS responsive layout,In revised zip,Sidebar theme toggle and assets/styles.css
+76,Deployment,Tests GitHub Actions Docker Render Procfile launchers,In revised zip,tests folder workflow Dockerfile render.yaml Procfile run scripts
